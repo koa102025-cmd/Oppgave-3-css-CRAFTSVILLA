@@ -1,0 +1,26 @@
+header {
+	display: flex;
+	align-items: center;
+}
+
+#logo {
+	display: flex;
+	align-items: center;
+	margin-left: 110px;
+}
+
+nav {
+	display: flex;
+	justify-content: end;
+	align-items: center;
+}
+
+@font-face {
+	font-family: Poppins Bold;
+	src: url(../assets/fonts/Poppins-Bold.ttf);
+}
+
+@font-face {
+	font-family: Poppins Regular;
+	src: url(../assets/fonts/Poppins-Regular.ttf);
+}
