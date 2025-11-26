@@ -17,6 +17,12 @@ h2 {
 	text-align: center;
 	margin-top: 55px;
 	margin-bottom: 34px;
+	transition: text-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover эффект */
+h2:hover {
+	transform: scale(1.05);
 }
 
 section {
@@ -25,6 +31,19 @@ section {
 	color: #642b20;
 	box-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
 	border-radius: 10px;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+	cursor: pointer;
+}
+
+section:hover {
+	transform: translateY(-5px); /* слегка поднимается */
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); /* более выраженная тень */
+}
+
+/* При нажатии */
+section:active {
+	transform: translateY(0); /* возвращается на место */
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* тень чуть меньше */
 }
 
 section div {
@@ -55,4 +74,28 @@ h3 {
 div p {
 	font-size: 13px;
 	margin: 5px 0px;
+}
+
+#ifremtiden {
+	color: whitesmoke;
+	width: 100px;
+	background-color: #a86a5e;
+	padding: 10px;
+	border-radius: 10px;
+}
+
+#div-videre {
+	background-color: #f9f9f9; /* светлый фон */
+	padding: 12px 20px;
+	border-radius: 10px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	transition: transform 0.3s ease, box-shadow 0.3s ease,
+		background-color 0.3s ease;
+	cursor: pointer;
+}
+
+#div-videre:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+	background-color: #ffe4df94; /* лёгкое выделение при наведении */
 }
