@@ -1,0 +1,45 @@
+<svg width="102" height="22" viewBox="0 0 102 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.33975 20.1667L6.82933 13.7271L1.8335 9.39583L8.4335 8.82292L11.0002 2.75L13.5668 8.82292L20.1668 9.39583L15.171 13.7271L16.6606 20.1667L11.0002 16.7521L5.33975 20.1667Z" fill="#1D1B20"/>
+<path d="M25.3397 20.1667L26.8293 13.7271L21.8335 9.39583L28.4335 8.82292L31.0002 2.75L33.5668 8.82292L40.1668 9.39583L35.171 13.7271L36.6606 20.1667L31.0002 16.7521L25.3397 20.1667Z" fill="#1D1B20"/>
+<path d="M45.3397 20.1667L46.8293 13.7271L41.8335 9.39583L48.4335 8.82292L51.0002 2.75L53.5668 8.82292L60.1668 9.39583L55.171 13.7271L56.6606 20.1667L51.0002 16.7521L45.3397 20.1667Z" fill="#1D1B20"/>
+<path d="M65.3397 20.1667L66.8293 13.7271L61.8335 9.39583L68.4335 8.82292L71.0002 2.75L73.5668 8.82292L80.1668 9.39583L75.171 13.7271L76.6606 20.1667L71.0002 16.7521L65.3397 20.1667Z" fill="#1D1B20"/>
+<path d="M85.3397 20.1667L86.8293 13.7271L81.8335 9.39583L88.4335 8.82292L91.0002 2.75L93.5668 8.82292L100.167 9.39583L95.171 13.7271L96.6606 20.1667L91.0002 16.7521L85.3397 20.1667Z" fill="#1D1B20"/>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</svg>

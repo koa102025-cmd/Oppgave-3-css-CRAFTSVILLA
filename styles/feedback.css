@@ -1,0 +1,78 @@
+body {
+	font-family: Poppins Regular;
+}
+
+#all {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 20px;
+	margin-bottom: 90px;
+}
+
+h2 {
+	color: #e24c31;
+	text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.7);
+	font-size: 35px;
+	text-align: center;
+	margin-top: 35px;
+	margin-bottom: 34px;
+	transition: text-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover эффект */
+h2:hover {
+	transform: scale(1.05);
+}
+
+section {
+	width: 350px;
+	height: 504px;
+	color: #642b20;
+	box-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
+	border-radius: 10px;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+	cursor: pointer;
+}
+
+section:hover {
+	transform: translateY(-5px); /* слегка поднимается */
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); /* более выраженная тень */
+}
+
+/* При нажатии */
+section:active {
+	transform: translateY(0); /* возвращается на место */
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* тень чуть меньше */
+}
+
+.feedback-img {
+	width: 350px;
+	height: 250px;
+	object-fit: cover;
+	border-radius: 0px 0px 10px 10px;
+	margin-top: 30px;
+}
+
+#star {
+	width: 90px;
+	height: 20px;
+}
+
+.course {
+	color: #e55b41;
+	font-family: Poppins Bold;
+	margin: 10px 0px;
+	font-size: 15px;
+	width: 300px;
+}
+
+.commentar {
+	width: 300px;
+	font-size: 14px;
+}
+
+#text {
+	margin-top: 10px;
+	margin-left: 10px;
+}
