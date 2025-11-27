@@ -24,5 +24,134 @@
 				<a href="../htmls/feedback.html"> <p>Feedback</p> </a>
 			</nav>
 		</header>
+
+		<main>
+			<div class="container">
+				<form action="">
+					<fieldset>
+						<legend>Booking</legend>
+						<div id="left">
+							<div id="name-div">
+								<div>
+									<label for="fname">First Name</label>
+									<input
+										type="text"
+										name="fname"
+										id="fname"
+										class="fname"
+										required />
+								</div>
+
+								<div>
+									<label for="lname">Last Name</label>
+									<input
+										type="text"
+										name="lname"
+										id="lname"
+										class="lname"
+										required />
+								</div>
+							</div>
+							<label for="email">Email address</label>
+							<input type="email" name="email" id="email" required />
+
+							<label for="activities">Activities</label>
+							<select name="activities" id="activities">
+								<option value="lamp-workshop">Lamp Workshop</option>
+								<option value="pottery-class">Pottery Class</option>
+								<option value="croissant-class">Croissant Baking Class</option>
+								<option value="mixology-class">Mixology Class</option>
+								<option value="pasta-class">Pasta Cooking Class</option>
+							</select>
+							<br />
+							<input
+								type="text"
+								name="additional-text"
+								id="additional-text"
+								placeholder="Additional information" />
+						</div>
+						<div id="right">
+							<label for="workshops">
+								<h3>Velg workshops</h3>
+							</label>
+
+							<div id="checkbox-div">
+								<div class="checkbox-item">
+									<input
+										type="checkbox"
+										id="mosaic"
+										name="workshop"
+										value="mosaic" />
+									<label for="mosaic">
+										Turkish Mosaic Lamp Workshop (Includes mosaic materials,
+										lamp base, colored glass pieces, and adhesive — $45)
+									</label>
+								</div>
+
+								<div class="checkbox-item">
+									<input
+										type="checkbox"
+										id="croissant"
+										name="workshop"
+										value="croissant" />
+									<label for="croissant">
+										French Croissant Baking Class (Includes ingredients, recipe
+										booklet, apron rental — $40)
+									</label>
+								</div>
+
+								<div class="checkbox-item">
+									<input
+										type="checkbox"
+										id="mixology"
+										name="workshop"
+										value="mixology" />
+									<label for="mixology">
+										Signature Mixology Class (Includes 3 cocktails, tools usage,
+										recipe cards — $35)
+									</label>
+								</div>
+
+								<div class="checkbox-item">
+									<input
+										type="checkbox"
+										id="pasta"
+										name="workshop"
+										value="pasta" />
+									<label for="pasta">
+										Fresh Pasta Cooking Class (Includes ingredients, pasta
+										roller usage, sauce kit — $30)
+									</label>
+								</div>
+
+								<div class="checkbox-item">
+									<input
+										type="checkbox"
+										id="pottery"
+										name="workshop"
+										value="pottery" />
+									<label for="pottery">
+										Pottery Wheel Throwing Class (Includes clay, wheel access,
+										firing & glazing of 1 piece — $55)
+									</label>
+								</div>
+							</div>
+
+							<div class="date-time">
+								<div>
+									<label for="date">Preferred Date:</label>
+									<input type="date" name="date" id="date" required />
+								</div>
+								<div>
+									<label for="time">Preferred Time:</label>
+									<input type="time" name="time" id="time" required />
+								</div>
+							</div>
+						</div>
+					</fieldset>
+					<input type="submit" id="submit" class="submit" value="Submit" />
+				</form>
+			</div>
+		</main>
 	</body>
 </html>
