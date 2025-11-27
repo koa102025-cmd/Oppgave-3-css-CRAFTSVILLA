@@ -1,11 +1,14 @@
 * {
 	margin: 0;
 	padding: 0px;
+	box-sizing: border-box;
 }
 
 body {
 	font-family: Poppins Regular;
 	background-color: #f8f8f8;
+	width: 100svw;
+	height: 100svh;
 }
 
 @font-face {
@@ -16,4 +19,8 @@ body {
 @font-face {
 	font-family: Poppins Regular;
 	src: url(../assets/fonts/Poppins-Regular.ttf);
+}
+
+.div-h2 {
+	text-align: center;
 }
